@@ -1,0 +1,18 @@
+#include <stdio.h>
+int main(void){
+    int n, temp, rev=0, digit;
+    printf("enter number:");
+    scanf("%d",&n);
+    temp =n;
+    while (n>0)
+    {
+        digit =n%10;
+        rev= rev* 10+digit;
+        n=n/10;
+    }
+    if(temp==rev)
+    printf("palindrome");
+else
+printf("not palindrome");
+return 0;
+}
